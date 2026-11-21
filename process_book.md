@@ -71,3 +71,35 @@
 
 *Resources*
 - HuggingFace
+
+
+**Date of Entry: 21.11.2026**
+
+*Worked on*
+- finbert, roberta implementation
+- loading the models from huggingface
+
+*Problems*
+- I realised finbert is not really that good at analysing monetary policy texts and sensing the dovish/hawkish sentiments
+- ...It is better for analysing financial texts aimed at companies
+- I found a model, trained on ecb statements, that after testing looks more promising
+
+*Learned*
+- huggingface workflow
+- how models evaluating a text sentiment work
+
+*Resources*
+- huggingface
+
+
+**Date of Entry: 2026**
+
+*Worked on*
+
+
+*Problems*
+
+*Learned*
+
+
+*Resources*
