@@ -19,7 +19,7 @@ print("Saved", len(df_ecb), "rows to ecb_press_conferences.csv")
 print("--- 2. Downloading market data ---")
 tickers = {"stoxx50": "^STOXX50E", "eurusd": "EURUSD=X"}
 for name, ticker in tickers.items():
-    px = yf.download(ticker, start="2003-12-01", end="2026-11-18", auto_adjust=True)
+    px = yf.download(ticker, start="1997-12-01", end="2026-11-18", auto_adjust=True)
     px.columns = px.columns.get_level_values(0)    # flatten the two-level header
     px.to_csv(f"{name}.csv")
 

@@ -92,14 +92,16 @@
 - huggingface
 
 
-**Date of Entry: 2026**
+**Date of Entry: 22.11. 2026**
 
 *Worked on*
-
+- volatility.py
+- calculated volatilities of EURUSD and STOXX
 
 *Problems*
+- glitched data in eurusd and stoxx
+- had to clean the datasets
 
 *Learned*
-
-
-*Resources*
+- improved my cleaning data skills
+- parkinson volatility formula
