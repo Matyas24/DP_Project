@@ -92,7 +92,7 @@
 - huggingface
 
 
-**Date of Entry: 22.11. 2026**
+**Date of Entry: 22.11.2026**
 
 *Worked on*
 - volatility.py
@@ -105,3 +105,51 @@
 *Learned*
 - improved my cleaning data skills
 - parkinson volatility formula
+
+*Resources*
+- Notebook from DP
+
+
+**Date of Entry: 23.11. 2026**
+
+*Worked on*
+- merge.py
+- features.py
+- sentiment.py
+- merging the sentiment features with the market data
+
+*Problems*
+- the statements are way longer than the 512 tokens the model can read
+- the model finds the hawkish sentences worse than the dovish ones
+
+*Learned*
+- tokens and the 512 token limit, scoring sentence by sentence
+- parquet file, saving the scores so the model does not have to run again
+- merge_asof and the gap days check
+
+*Resources*
+- huggingface
+- ClaudeAI
+
+
+**Date of Entry: 24.11.2026**
+
+*Worked on*
+- model.py
+- forecasting with an expanding window (OLS), rmse and mae
+- Diebold-Mariano test and Clark-West test
+- gradient boosting as a second model
+
+*Problems*
+- a lot of errors, mixed up variable names (ols/model, T/t) and a stray .stats
+- the p values of DM and CW were very different, I did not understand why
+- gradient boosting baseline worse than the OLS baseline
+
+*Learned*
+- expanding window out of sample, so there is no look-ahead
+- DM is two sided, CW is one sided and made for nested models
+- GradientBoostingRegressor arguments (n_estimators, learning_rate, max_depth)
+
+*Resources*
+- scikit-learn documentation
+- ClaudeAI

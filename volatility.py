@@ -39,11 +39,13 @@ df_eurusd.info()
 print()
 
 
-def add_volatility(df, horizon):
+def add_volatility(df):
     out = df.sort_values("Date").reset_index(drop=True).copy()
     out["log_return"] = np.log(out["Close"]).diff()
     out["parkinson_vol"] = np.sqrt((1/(4*np.log(2)))*(np.log(out["High"]/out["Low"]))**2)
-    out["realized_vol_fwd"] = np.sqrt((out["log_return"] ** 2).rolling(horizon).mean()).shift(-horizon)
+    out["realized_vol_fwd_5d"] = np.sqrt((out["log_return"] ** 2).rolling(5).mean()).shift(-5)
+    out["realized_vol_past_5d"] = np.sqrt((out["log_return"] ** 2).rolling(5).mean())
+    out["realized_vol_past_22d"] = np.sqrt((out["log_return"] ** 2).rolling(22).mean())
 
     return out
 
@@ -100,11 +102,11 @@ results = {}
 for name in ["stoxx50", "eurusd"]:
     df = pd.read_csv(RAW / f"{name}.csv", parse_dates=["Date"])
     df = clean_prices(df, name)
-    df = add_volatility(df, 5)
+    df = add_volatility(df)
     df.to_csv(OUT / f"{name}_vol.csv", index=False)
     results[name] = df
     print(name)
-    print(df[["log_return", "parkinson_vol", "realized_vol_fwd"]].describe())
+    print(df[["log_return", "parkinson_vol", "realized_vol_fwd_5d", "realized_vol_past_5d", "realized_vol_past_22d"]].describe())
 
 
 df_stoxx_vol = results["stoxx50"]
