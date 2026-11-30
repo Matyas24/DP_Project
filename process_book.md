@@ -153,3 +153,45 @@
 *Resources*
 - scikit-learn documentation
 - ClaudeAI
+
+**Date of Entry: 28.11.2026**
+
+*Worked on*
+- regression.py (regression on the full sample)
+- started the Jupyter notebook ecb_sentiment_volatility.ipynb
+- put the pipeline in the notebook step by step: download, cleaning, volatility, sentiment, features, merge
+- check if the model separates the 2008-09 cuts from the 2022-23 hikes
+
+*Problems*
+- JupyterLab error at the start, kernel did not work
+- empty notebook file, had to delete it and make a new one
+- scoring cell was broken (indentation, SCORES defined inside the if)
+
+*Learned*
+- RUN_DOWNLOAD and RUN_SCORING switches, so the notebook runs without downloading or scoring again
+- notebook building from scratch
+
+*Resources*
+- JupyterLab
+- ClaudeAI
+
+
+**Date of Entry: 29.11.2026**
+
+*Worked on*
+- went through the whole notebook and wrote a sentence under every output
+- result tables for the four combinations (STOXX/EURUSD, OLS/GB) and the export to results.xlsx
+- first graphs: forecast vs actual, scatter, cumulative error, RMSE improvement
+
+*Problems*
+- p values showed NaN in the tables, two different column names in the dict (p_2sided and dm_p_2sided)
+- .str.replace gave a regex problem in the bar chart
+
+*Learned*
+- several dataframes in one Excel file with pd.ExcelWriter
+- subplots, barh, axvspan and np.cumsum in matplotlib
+- cumulative squared error plot shows when a model loses, not only if it does
+
+*Resources*
+- matplotlib documentation
+- ClaudeAI
