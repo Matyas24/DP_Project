@@ -195,3 +195,27 @@
 *Resources*
 - matplotlib documentation
 - ClaudeAI
+
+**Date of Entry: 7.12.2026**
+
+*Worked on*
+- second check of the whole notebook, compared every claim with the output
+- descriptions for each graph
+- x axis of the RMSE graph (space on the right, more numbers)
+
+*Problems*
+- the GB line in the first graph was not labelled clearly
+
+*Learned*
+- set_xlim and set_xticks
+- result of the project: no sentiment feature is significantly better than the baseline, the extra coefficients mostly add noise
+
+*Resources*
+- matplotlib documentation
+- ClaudeAI
+
+
+**Date of Entry: 8.12.2026**
+
+*Worked on*
+- project_description.md
