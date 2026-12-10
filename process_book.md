@@ -219,3 +219,9 @@
 
 *Worked on*
 - project_description.md
+
+
+**Date of Entry: 8.12.2026**
+
+*Worked on*
+- added the green line to the scatter plot after discussion in class due to the outlier biasing the regression's Beta
